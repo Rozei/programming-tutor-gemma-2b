@@ -1,0 +1,10 @@
+What is a list comprehension and when should I use it?
+How do I read a JSON file in Python?
+What is the difference between == and is in Python?
+How do I reverse a string in Python?
+Write a function that returns the n-th Fibonacci number.
+How do I sort a list of dicts by one of their keys?
+What is a generator and how is it different from a list?
+How do I open a file safely so it always gets closed?
+Explain *args and **kwargs with a short example.
+How do I make HTTP requests in Python?
